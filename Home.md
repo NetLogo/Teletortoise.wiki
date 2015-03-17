@@ -27,3 +27,9 @@ You can also pick any model from the NetLogo Models Library from the menu at the
 Typing `/help` at the Chatter prompt will tell you what keystrokes are available besides Tab.
 
 Typing `/commands` at the Chatter prompt will tell you what additional commands BizzleBot knows.
+
+# Previous Influences
+
+* [Seth Tisue's Wolf](https://github.com/SethTisue/Wolf)
+* [Philip Woods's node.js Web Client](https://github.com/NetLogo/NetLogo-Web-Client)
+* [NetLogo](https://github.com/NetLogo/NetLogo)
